@@ -26,16 +26,3 @@
 > $roblox-place-criteria Проверь существующий плейс перед релизом. Покажи критерии, которые прошли проверку, и условия, которые мешают подтвердить готовность.
 
 Базовые сценарии и пример отчёта находятся в [матрице приёмки](.agents/skills/roblox-place-criteria/references/acceptance.md).
-
-## Публикация репозитория на GitHub
-
-Создайте пустой репозиторий на GitHub без начального README, лицензии и `.gitignore`. Войдите в GitHub для Git и выполните команды ниже в папке `roblox-place-criteria`, где лежит этот README. Когда PowerShell попросит URL, вставьте адрес нового репозитория. [Инструкция GitHub](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github?platform=windows)
-
-```powershell
-git init -b main
-git add -- README.md .agents/skills/roblox-place-criteria .claude/skills/roblox-place-criteria prompts/deepseek.md
-git commit -m "Add Roblox Place Criteria skill"
-$repoUrl = Read-Host 'URL репозитория GitHub'
-git remote add origin $repoUrl
-git push -u origin main
-```
